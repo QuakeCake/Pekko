@@ -1,0 +1,24 @@
+# Godot 4+ specific ignores
+# (.import and .uid files next to assets SHOULD be committed)
+.godot/
+/android/
+# Temp copies Godot makes of locked GDExtension libraries
+~*.dll
+
+# C# / .NET build output
+bin/
+obj/
+*.user
+mono_crash.*.json
+
+# IDEs
+.vs/
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
